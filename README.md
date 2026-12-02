@@ -97,8 +97,8 @@ Release artifacts are named `dsh-remote-shell-<version>-<os>-<arch>.<ext>`; the 
 `.github/workflows/release.yml` builds both platforms and attaches the installers to a GitHub Release. Push a `v*` tag:
 
 ```sh
-git tag v0.1.0
-git push origin v0.1.0
+git tag v0.1.1
+git push origin v0.1.1
 ```
 
 The build matrix runs on `ubuntu-22.04` and `windows-2022`. Building Windows on a Windows runner is what produces a real NSIS `.exe`: packaging it from Linux falls back to a zip because electron-builder needs Wine to finish the installer's resource pass. A manual **Release → Run workflow** performs the same build and uploads the artifacts to the run without publishing a release.

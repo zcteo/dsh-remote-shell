@@ -1,7 +1,7 @@
 {
   "name": "dsh-remote-shell",
   "description": "Electron shell that opens a DeepSeek Harness Web backend you enter yourself; it starts no Host and bundles no dsh runtime",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "license": "MIT",
   "author": {

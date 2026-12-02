@@ -97,8 +97,8 @@ pnpm run package:win:x64
 `.github/workflows/release.yml` 会构建两个平台，并把安装包附加到 GitHub Release。推送 `v*` 标签即可：
 
 ```sh
-git tag v0.1.0
-git push origin v0.1.0
+git tag v0.1.1
+git push origin v0.1.1
 ```
 
 构建矩阵运行在 `ubuntu-22.04` 与 `windows-2022`。在 Windows runner 上构建才能产出真正的 NSIS `.exe`：在 Linux 上打包 Windows 会退化为 zip，因为 electron-builder 需要 Wine 完成安装包的资源处理。手动触发 **Release → Run workflow** 会执行同样的构建并把产物上传到本次运行，但不发布 Release。
